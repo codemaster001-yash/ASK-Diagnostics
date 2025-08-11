@@ -1,0 +1,5 @@
+{
+  "name": "ASK Diagnostics",
+  "description": "An AI-powered web application that dynamically generates a user interface to guide experts through complex diagnostic and troubleshooting processes. The app uses Gemini to create an interactive, step-by-step workflow based on user input, making expert knowledge accessible and visual.",
+  "requestFramePermissions": []
+}
